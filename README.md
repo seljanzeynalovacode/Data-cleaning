@@ -1,50 +1,166 @@
-Data Analysis and Preprocessing Project
-This repository contains a comprehensive data analysis and cleaning workflow performed in a Jupyter Notebook. The project focuses on transforming raw datasets into clean, actionable insights through rigorous preprocessing and exploratory analysis.
+# ☕ Data Analysis and Preprocessing Project
 
-📌 Project Overview
-"The objective of this project is to clean a cafe sales dataset, handle missing values, and analyze customer purchasing patterns to improve business efficiency."
+A comprehensive data analysis and preprocessing project built with **Python** and **Jupyter Notebook**. This project demonstrates the complete workflow of transforming raw data into a clean, structured dataset through data cleaning, feature engineering, and exploratory data analysis (EDA).
 
-🛠 Tech Stack
-The following tools and libraries were used to develop this project:
+The primary goal of this project is to improve data quality, uncover meaningful business insights, and prepare the dataset for future reporting or machine learning applications.
 
-Python (Core Language)
+---
 
-Pandas & NumPy (Data Manipulation & Cleaning)
+## 📌 Project Overview
 
-Matplotlib & Seaborn (Data Visualization)
+This project focuses on analyzing a **cafe sales dataset** by applying various data preprocessing techniques and visualization methods.
 
-Scikit-learn (Data Preprocessing)
+### Main objectives:
 
-Jupyter Notebook (Development Environment)
+- Clean and preprocess raw sales data.
+- Handle missing values and duplicate records.
+- Standardize inconsistent data formats.
+- Perform exploratory data analysis (EDA).
+- Discover customer purchasing patterns.
+- Prepare a high-quality dataset for further analysis or machine learning.
 
-📂 Repository Structure
-data/: Contains the raw and processed CSV files.
+---
 
-notebooks/: Includes the .ipynb file with the full analysis and code.
+## 🛠 Technologies Used
 
-visuals/: Exported charts and graphs.
+- **Python**
+- **Pandas**
+- **NumPy**
+- **Matplotlib**
+- **Seaborn**
+- **Scikit-learn**
+- **Jupyter Notebook**
 
-🚀 Getting Started
-Prerequisites
-Ensure you have Python installed, then install the required dependencies:
+---
 
-Bash
+## 📂 Project Structure
+
+```
+Data-cleaning/
+│
+├── data/
+│   ├── raw_data.csv
+│   └── cleaned_data.csv
+│
+├── notebooks/
+│   └── Data_Cleaning.ipynb
+│
+├── visuals/
+│   ├── sales_analysis.png
+│   ├── customer_distribution.png
+│   └── ...
+│
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure Python is installed on your machine.
+
+Install the required packages:
+
+```bash
 pip install pandas numpy matplotlib seaborn scikit-learn notebook
-Installation & Execution
-Clone the repository:
-Bash
-https://github.com/seljanzeynalovacode/Data-cleaning.git
+```
 
-📊 Workflow & Features
-Data Cleaning: Implemented techniques to handle null values, remove duplicates, and fix formatting inconsistencies.
+---
 
-Feature Engineering: Applied price mapping and data imputation to enhance the dataset.
+## 📥 Installation
 
-Exploratory Data Analysis (EDA): Performed statistical analysis and created visualizations to identify trends and correlations.
+Clone this repository:
 
-Exporting Results: Generated a finalized, clean dataset ready for machine learning or reporting.
+```bash
+git clone https://github.com/seljanzeynalovacode/Data-cleaning.git
+```
 
-📝 Key Insights
-Highlight a major finding (e.g., "Identified a 15% increase in sales during specific hours").
+Navigate to the project directory:
 
-Mention the efficiency of the cleaning process (e.g., "Reduced data noise by 20%").
+```bash
+cd Data-cleaning
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the notebook located in the **notebooks/** folder.
+
+---
+
+## 📊 Project Workflow
+
+### ✔ Data Cleaning
+
+- Handling missing values
+- Removing duplicate records
+- Correcting inconsistent formatting
+- Standardizing categorical values
+
+### ✔ Feature Engineering
+
+- Price mapping
+- Data imputation
+- Data transformation
+- Feature preparation
+
+### ✔ Exploratory Data Analysis (EDA)
+
+- Sales trend analysis
+- Customer purchasing behavior
+- Correlation analysis
+- Statistical summaries
+- Data visualization
+
+### ✔ Data Export
+
+- Generated a cleaned dataset ready for:
+  - Business reporting
+  - Dashboard development
+  - Machine Learning models
+
+---
+
+## 📈 Key Features
+
+- Comprehensive data preprocessing pipeline
+- Missing value handling
+- Duplicate detection and removal
+- Data normalization
+- Feature engineering
+- Business-oriented visualizations
+- Clean dataset generation
+
+---
+
+## 💡 Key Insights
+
+Some insights obtained during the analysis include:
+
+- Identified customer purchasing trends through exploratory analysis.
+- Improved dataset consistency by handling missing values and removing duplicate records.
+- Produced a structured and analysis-ready dataset suitable for predictive modeling and reporting.
+
+> **Note:** The insights may vary depending on future updates to the dataset.
+
+---
+
+## 🎯 Future Improvements
+
+- Build predictive machine learning models.
+- Develop an interactive dashboard using Power BI or Tableau.
+- Automate the preprocessing pipeline.
+- Perform advanced statistical analysis.
+
+---
+
+## 👩‍💻 Author
+
+**Seljan Zeynalova**
+
+- GitHub: https://github.com/seljanzeynalovacode
